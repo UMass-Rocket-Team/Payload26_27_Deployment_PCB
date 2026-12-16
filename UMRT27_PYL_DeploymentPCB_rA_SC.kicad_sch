@@ -35,16 +35,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 85.09) (xy 66.04 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e6faf47-d26c-4d6e-b206-a56341c9aba2")
-	)
-	(wire
-		(pts
 			(xy 92.075 21.59) (xy 115.57 21.59)
 		)
 		(stroke
@@ -105,6 +95,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 85.09) (xy 64.77 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f779845-ade4-49a9-98f9-f6aa54289b5b")
+	)
+	(wire
+		(pts
 			(xy 101.6 77.47) (xy 101.6 104.14)
 		)
 		(stroke
@@ -125,16 +125,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 85.09) (xy 46.99 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87e90842-c4e9-4fae-95eb-aed3457967bc")
-	)
-	(wire
-		(pts
 			(xy 107.95 72.39) (xy 107.95 99.06)
 		)
 		(stroke
@@ -142,16 +132,6 @@
 			(type default)
 		)
 		(uuid "8df92ffb-e85f-4204-aa0d-62f00ee9eb93")
-	)
-	(wire
-		(pts
-			(xy 69.85 85.09) (xy 69.85 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "936fb355-95e9-474f-a068-0bd7eb5dab4b")
 	)
 	(wire
 		(pts
@@ -165,13 +145,23 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 85.09) (xy 62.23 93.98)
+			(xy 68.58 85.09) (xy 68.58 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a7baded8-05e5-4e0f-accb-06440a480249")
+		(uuid "b5be122f-76cf-4dff-ac66-0f53113c05b2")
+	)
+	(wire
+		(pts
+			(xy 60.96 85.09) (xy 60.96 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3ee0da8-87eb-48d7-8d15-e8a448415e23")
 	)
 	(wire
 		(pts
@@ -195,16 +185,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 85.09) (xy 50.8 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ded8196c-bb75-4731-8fc3-e62001571b4a")
-	)
-	(wire
-		(pts
 			(xy 92.075 72.39) (xy 107.95 72.39)
 		)
 		(stroke
@@ -212,26 +192,6 @@
 			(type default)
 		)
 		(uuid "e1a12ada-4d90-4579-af6f-bebbcbefd1df")
-	)
-	(wire
-		(pts
-			(xy 54.61 85.09) (xy 54.61 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e33236c5-b476-4568-9e9f-c3ebe510c753")
-	)
-	(wire
-		(pts
-			(xy 58.42 85.09) (xy 58.42 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e725e7f7-3410-4772-a5bb-9cde93eb2ea7")
 	)
 	(wire
 		(pts
@@ -262,16 +222,6 @@
 			(type default)
 		)
 		(uuid "f64563d3-3a9f-4ebb-ad67-e8a56ac6d675")
-	)
-	(wire
-		(pts
-			(xy 43.18 85.09) (xy 43.18 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8a4109e-b531-4712-85e8-4bd25d78f2cd")
 	)
 	(wire
 		(pts
@@ -406,9 +356,9 @@
 				(justify left top)
 			)
 		)
-		(pin "DRV_nSLEEP" input
-			(at 43.18 93.98 90)
-			(uuid "ab701c1e-286e-4e3f-b4ac-920d726fedba")
+		(pin "SERVO1_PWM" input
+			(at 64.77 93.98 90)
+			(uuid "8778670d-18b4-463d-8fa5-70cffbafa37a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -417,8 +367,8 @@
 			)
 		)
 		(pin "SERVO_EN" input
-			(at 46.99 93.98 90)
-			(uuid "53ea3ed3-83ad-4618-b9ad-5d90671d3e1d")
+			(at 68.58 93.98 90)
+			(uuid "7250b76e-ab16-479e-a743-67f578406f79")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -426,59 +376,9 @@
 				(justify right)
 			)
 		)
-		(pin "DRV_BIN1" input
-			(at 50.8 93.98 90)
-			(uuid "d036ebd6-4dbd-4135-bedb-e5a32b009ccb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DRV_BIN2" input
-			(at 54.61 93.98 90)
-			(uuid "e9cf8dae-6db4-4912-a69f-5c41cd3f276f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DRV_AIN1" input
-			(at 58.42 93.98 90)
-			(uuid "c3b64689-263d-4e5e-916c-47931a847afa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DRV_nFAULT" output
-			(at 62.23 93.98 90)
-			(uuid "7a21fb51-c0c3-4969-81b5-9defe7227aa7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DRV_AIN2" input
-			(at 66.04 93.98 90)
-			(uuid "82607ba6-7c79-43c0-bceb-3b872f72711c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SERVO_PWM" input
-			(at 69.85 93.98 90)
-			(uuid "62693258-4605-4143-b30a-a6bd07670ff2")
+		(pin "SERVO2_PWM" input
+			(at 60.96 93.98 90)
+			(uuid "45ce9aab-3fc9-4d28-b1a9-e57a4c605000")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -542,16 +442,6 @@
 				(justify right)
 			)
 		)
-		(pin "DRV_AIN1" output
-			(at 58.42 85.09 270)
-			(uuid "40f50e22-32c2-4b50-8910-b3bac28b5bf6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "SPI2_SCK" output
 			(at 92.075 21.59 0)
 			(uuid "62e111ac-d91a-4661-9167-3aebdd940349")
@@ -562,16 +452,6 @@
 				(justify right)
 			)
 		)
-		(pin "DRV_nSLEEP" output
-			(at 43.18 85.09 270)
-			(uuid "8ea95044-3158-4d20-903d-d0e753efed1c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "VBAT_SENSE" input
 			(at 92.075 77.47 0)
 			(uuid "e5c9a25c-7116-413f-983e-06c5f4e84ac0")
@@ -580,26 +460,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "DRV_BIN1" output
-			(at 50.8 85.09 270)
-			(uuid "a578fdda-49da-4db2-941e-f5cfd485539c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DRV_nFAULT" input
-			(at 62.23 85.09 270)
-			(uuid "f218d873-8333-4573-ae1e-b73fad226807")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "BNO_INT" input
@@ -640,16 +500,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "DRV_AIN2" output
-			(at 66.04 85.09 270)
-			(uuid "e6bcd550-c13b-4c3f-a778-1da7886423e8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "BNO_CS" output
@@ -702,36 +552,6 @@
 				(justify right)
 			)
 		)
-		(pin "SERVO_EN" output
-			(at 46.99 85.09 270)
-			(uuid "daac8661-eb8a-4694-ad40-6a385ddf3be4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DRV_BIN2" output
-			(at 54.61 85.09 270)
-			(uuid "a56a53d0-e889-4a54-ba39-8d6e665a03ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SERVO_PWM" output
-			(at 69.85 85.09 270)
-			(uuid "546e7dc1-cf62-42b8-94d6-3caea1cc5e87")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "RBF_SENSE" input
 			(at 92.075 82.55 0)
 			(uuid "7ea55bc6-e7d5-409d-9b71-9614b937ec65")
@@ -740,6 +560,36 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "SERVO2_PWM" output
+			(at 60.96 85.09 270)
+			(uuid "334a98df-aeed-44b8-81da-f33d921af0cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SERVO1_PWM" output
+			(at 64.77 85.09 270)
+			(uuid "3c6969d9-3bee-4225-a48a-8351e829dadf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SERVO_EN" output
+			(at 68.58 85.09 270)
+			(uuid "3a92be09-ea9a-4114-861a-7976ddd7a6fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

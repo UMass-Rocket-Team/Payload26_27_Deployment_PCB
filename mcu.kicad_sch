@@ -3992,8 +3992,12 @@
 		(uuid "ce6ed615-7d0c-4e9f-b405-b1bab2fd10d3")
 	)
 	(no_connect
-		(at 91.44 151.13)
-		(uuid "35584001-4dd3-4996-95b6-2eb89d2dfbc5")
+		(at 55.88 143.51)
+		(uuid "13a6958f-7eaf-4e8d-9ba2-34d86fb4cad1")
+	)
+	(no_connect
+		(at 55.88 140.97)
+		(uuid "1b6e08c7-30c4-4808-8e33-c31c464c85df")
 	)
 	(no_connect
 		(at 91.44 161.29)
@@ -4004,6 +4008,10 @@
 		(uuid "6537c8a4-7c9d-45c3-aacd-65ae1b949597")
 	)
 	(no_connect
+		(at 91.44 158.75)
+		(uuid "71826adf-f3e4-4e0b-b95a-a2ca796e1564")
+	)
+	(no_connect
 		(at 55.88 107.95)
 		(uuid "7b7acf8a-11f6-4359-ac5a-d1f91bd48bdc")
 	)
@@ -4012,8 +4020,16 @@
 		(uuid "807cf7dc-7098-42ee-b674-7fd2627aae65")
 	)
 	(no_connect
+		(at 91.44 151.13)
+		(uuid "887c684d-fe76-413a-aca3-f7fa6f5eb3bb")
+	)
+	(no_connect
 		(at 55.88 151.13)
 		(uuid "928b9253-62a8-4e51-8ad0-6a99ceef22a4")
+	)
+	(no_connect
+		(at 55.88 146.05)
+		(uuid "962bda67-be76-4f59-9092-a1fb16b8c0b8")
 	)
 	(no_connect
 		(at 91.44 138.43)
@@ -4024,8 +4040,8 @@
 		(uuid "9f69a876-9a52-4938-89b0-8ade0aaf07dd")
 	)
 	(no_connect
-		(at 91.44 158.75)
-		(uuid "a79883d1-d0f8-4feb-b4c5-39f1ffd4d6b7")
+		(at 55.88 133.35)
+		(uuid "a3a4c7b8-cb12-4926-b4d7-2ea2d49de4a2")
 	)
 	(no_connect
 		(at 91.44 125.73)
@@ -4048,8 +4064,8 @@
 		(uuid "e26648d8-96f1-41f1-ab2b-8e63472ba61c")
 	)
 	(no_connect
-		(at 91.44 156.21)
-		(uuid "e5cd39b3-9cfe-47ce-beb3-6938fd5d7f35")
+		(at 55.88 138.43)
+		(uuid "ee9c2efd-bdf9-402c-9af3-80d3e0f42acb")
 	)
 	(no_connect
 		(at 55.88 113.03)
@@ -4058,6 +4074,10 @@
 	(no_connect
 		(at 91.44 118.11)
 		(uuid "f2f7bfbb-f056-4266-a0ce-a78d95274b20")
+	)
+	(no_connect
+		(at 55.88 135.89)
+		(uuid "fcb7830f-14b5-4b94-9c34-58d8c738cf92")
 	)
 	(wire
 		(pts
@@ -4088,16 +4108,6 @@
 			(type default)
 		)
 		(uuid "04bddb91-855b-4c96-b3d2-df8d77bfac7d")
-	)
-	(wire
-		(pts
-			(xy 50.8 138.43) (xy 55.88 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05373924-b310-4db6-95ab-ac60a8aa0655")
 	)
 	(wire
 		(pts
@@ -4138,16 +4148,6 @@
 			(type default)
 		)
 		(uuid "1669dcbb-9744-4af4-8573-ec88f1c70152")
-	)
-	(wire
-		(pts
-			(xy 50.8 140.97) (xy 55.88 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17b37a47-78d3-4e74-b531-882f95543d99")
 	)
 	(wire
 		(pts
@@ -4351,16 +4351,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 143.51) (xy 55.88 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77bcc35f-9e3b-4c23-b66b-3bb908728537")
-	)
-	(wire
-		(pts
 			(xy 142.24 181.61) (xy 147.32 181.61)
 		)
 		(stroke
@@ -4388,16 +4378,6 @@
 			(type default)
 		)
 		(uuid "81aab32e-660a-4793-8341-91256148f6fd")
-	)
-	(wire
-		(pts
-			(xy 50.8 133.35) (xy 55.88 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "835bdf6c-6ef4-4c28-9e4d-385cfaa4b85b")
 	)
 	(wire
 		(pts
@@ -4531,16 +4511,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 135.89) (xy 55.88 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd26fa0c-779d-4775-8d67-639d477c5faf")
-	)
-	(wire
-		(pts
 			(xy 45.72 45.72) (xy 45.72 48.26)
 		)
 		(stroke
@@ -4631,6 +4601,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 156.21) (xy 96.52 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc2e2fa0-8888-4b70-8b8e-386b3eb8b51d")
+	)
+	(wire
+		(pts
 			(xy 95.25 97.79) (xy 91.44 97.79)
 		)
 		(stroke
@@ -4668,16 +4648,6 @@
 			(type default)
 		)
 		(uuid "eccd99b6-5b45-4b78-a855-7bfe85ed716b")
-	)
-	(wire
-		(pts
-			(xy 50.8 146.05) (xy 55.88 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee6f80f1-b3cc-42ef-8772-a6fdf7c3f010")
 	)
 	(wire
 		(pts
@@ -4982,17 +4952,6 @@
 		)
 		(uuid "14d461f7-9aee-4845-9d38-4dcc7d4a0325")
 	)
-	(hierarchical_label "DRV_AIN2"
-		(shape output)
-		(at 50.8 135.89 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1ead6b71-b0a4-42e0-a3c4-ec57fe9bb0fa")
-	)
 	(hierarchical_label "BNO_CS"
 		(shape output)
 		(at 96.52 168.91 0)
@@ -5026,17 +4985,6 @@
 		)
 		(uuid "338e33cc-26d5-40ff-9fe3-4f1704118238")
 	)
-	(hierarchical_label "DRV_AIN1"
-		(shape output)
-		(at 50.8 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "33c57c65-2260-4a67-9c1d-f8fe40c085ef")
-	)
 	(hierarchical_label "SPI2_MOSI"
 		(shape output)
 		(at 96.52 176.53 0)
@@ -5058,17 +5006,6 @@
 			(justify left)
 		)
 		(uuid "3df76b46-57c8-416f-9bee-de88c4ef344c")
-	)
-	(hierarchical_label "DRV_BIN1"
-		(shape output)
-		(at 50.8 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5c7b9e14-4c4c-434f-bc8b-aeb14a1bee88")
 	)
 	(hierarchical_label "BNO_RST"
 		(shape output)
@@ -5103,16 +5040,16 @@
 		)
 		(uuid "73201aef-720b-46f1-b89e-506b23aa4f78")
 	)
-	(hierarchical_label "DRV_nSLEEP"
+	(hierarchical_label "SERVO2_PWM"
 		(shape output)
-		(at 50.8 143.51 180)
+		(at 96.52 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "8832d16f-eadd-43b8-9681-e3e50c4a6ec0")
+		(uuid "740d8f2d-e3a4-4ff5-9367-eadf878bef44")
 	)
 	(hierarchical_label "VBAT_SENSE"
 		(shape input)
@@ -5125,29 +5062,7 @@
 		)
 		(uuid "a4911ec9-f187-479c-a2b5-29656e4fc456")
 	)
-	(hierarchical_label "DRV_nFAULT"
-		(shape input)
-		(at 50.8 146.05 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a6900497-190b-4dff-a811-b9823cd17998")
-	)
-	(hierarchical_label "DRV_BIN2"
-		(shape output)
-		(at 50.8 140.97 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bc6027ff-086c-4001-aeb0-e19a61e64d63")
-	)
-	(hierarchical_label "SERVO_PWM"
+	(hierarchical_label "SERVO1_PWM"
 		(shape output)
 		(at 96.52 153.67 0)
 		(effects
@@ -9662,6 +9577,17 @@
 				)
 			)
 		)
+		(property "MPN" "ABS07-LR-32.768KHZ-6-T"
+			(at 46.99 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97ea1c94-9264-409d-be56-c36c02268c42")
 		)
@@ -10348,7 +10274,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "DeploymentModule:XDCR_CPI-2207-95-SMT-TR"
 			(at 61.595 31.75 90)
 			(hide yes)
 			(show_name no)

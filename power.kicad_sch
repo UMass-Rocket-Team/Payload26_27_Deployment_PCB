@@ -6247,7 +6247,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal"
 			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -6270,6 +6270,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 31.75 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "43650-0200"
 			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -6815,7 +6826,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
 			(at 63.5 136.652 90)
 			(hide yes)
 			(show_name no)
@@ -6839,6 +6850,17 @@
 		)
 		(property "Description" "Fuse"
 			(at 63.5 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0454010.MR"
+			(at 63.5 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

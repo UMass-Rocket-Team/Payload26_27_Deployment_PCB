@@ -13,7 +13,7 @@
 		(comment 2 "Designer: Sean Chiaramonte")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -24,7 +24,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -33,7 +33,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
+			(property "Value" "Conn_01x03"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -65,7 +65,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -98,9 +98,9 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_01x03_1_1"
 				(rectangle
-					(start -1.27 1.27)
+					(start -1.27 3.81)
 					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
@@ -108,6 +108,17 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -133,7 +144,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -151,7 +162,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -161,6 +172,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -748,6 +777,10 @@
 		(color 0 0 0 0)
 		(uuid "137febac-1664-459f-ab8c-2b0d5431f8de")
 	)
+	(no_connect
+		(at 163.83 68.58)
+		(uuid "30a42caf-034e-4e60-9e39-c64c444c22ec")
+	)
 	(wire
 		(pts
 			(xy 106.68 67.31) (xy 109.22 67.31)
@@ -760,13 +793,13 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 66.04) (xy 158.75 66.04)
+			(xy 163.83 63.5) (xy 158.75 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "179b6eec-d3ee-4bd8-9ea3-72550f51cff5")
+		(uuid "9c1f8a7e-db30-49ab-b71a-e7269b95316d")
 	)
 	(wire
 		(pts
@@ -799,6 +832,16 @@
 		(uuid "c1018c14-baf6-4d26-b2d0-6244a03ce396")
 	)
 	(label "ROVER_nEN"
+		(at 158.75 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ec0a958-d3e6-4a6c-8d56-3c11dadfe23a")
+	)
+	(label "ROVER_nEN"
 		(at 119.38 57.15 0)
 		(effects
 			(font
@@ -807,16 +850,6 @@
 			(justify left bottom)
 		)
 		(uuid "ba41d9dc-1d9b-4b56-a3e1-56309edf24c2")
-	)
-	(label "ROVER_nEN"
-		(at 158.75 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fd6efb5f-19f4-4313-b925-5905b200b3cd")
 	)
 	(hierarchical_label "ROVER_EN"
 		(shape input)
@@ -903,85 +936,6 @@
 			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
 				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
 					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 163.83 68.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ae14e91-16c1-4fb6-8df4-49ba2eb32ed7")
-		(property "Reference" "#PWR0106"
-			(at 157.48 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 160.02 68.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e76e5af-0591-41d5-8123-ac7c01e2a732")
-		)
-		(instances
-			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
-				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
-					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -1153,7 +1107,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
+		(lib_id "Connector_Generic:Conn_01x03")
 		(at 168.91 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -1165,7 +1119,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e4b2ed2-0706-4ec2-a69e-32fd7c328513")
 		(property "Reference" "J8"
-			(at 171.45 66.0399 0)
+			(at 171.45 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1176,7 +1130,7 @@
 			)
 		)
 		(property "Value" "ROVER"
-			(at 171.45 68.5799 0)
+			(at 171.45 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1186,7 +1140,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal"
 			(at 168.91 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1208,7 +1162,18 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 168.91 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM03B-GHS-TB"
 			(at 168.91 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1225,10 +1190,92 @@
 		(pin "2"
 			(uuid "c879d953-2a00-484e-9039-ef59c4cc9966")
 		)
+		(pin "3"
+			(uuid "2a04003f-2b14-4f06-95a0-fa00b879e15a")
+		)
 		(instances
 			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
 				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 163.83 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ec07f8e-b89c-495b-879b-6ed308c13bdb")
+		(property "Reference" "#PWR0106"
+			(at 157.48 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 66.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 163.83 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91ff68f6-1b15-401f-babc-67f1ee39e45b")
+		)
+		(instances
+			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
+				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
