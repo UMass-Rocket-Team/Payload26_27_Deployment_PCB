@@ -200,6 +200,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -775,7 +941,7 @@
 		(at 109.22 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "137febac-1664-459f-ab8c-2b0d5431f8de")
+		(uuid "7ae995ef-a0f7-4b71-88a8-63199743d04b")
 	)
 	(no_connect
 		(at 163.83 68.58)
@@ -783,13 +949,33 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 67.31) (xy 109.22 67.31)
+			(xy 153.67 95.25) (xy 153.67 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "013e0e29-8a14-4f72-a87c-761e09439b34")
+		(uuid "509cfef1-c5fa-4b38-b1d7-2f8964e6daac")
+	)
+	(wire
+		(pts
+			(xy 109.22 67.31) (xy 111.76 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7121cb1a-5a30-40e5-8fa4-71ddfcdea50b")
+	)
+	(wire
+		(pts
+			(xy 153.67 82.55) (xy 153.67 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "736cc9f4-e63a-4470-828c-a9ebb37ce847")
 	)
 	(wire
 		(pts
@@ -803,16 +989,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 67.31) (xy 109.22 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc11a0a3-2c5c-4708-b0b8-c01e45db8c68")
-	)
-	(wire
-		(pts
 			(xy 119.38 62.23) (xy 119.38 57.15)
 		)
 		(stroke
@@ -823,13 +999,43 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 67.31) (xy 111.76 67.31)
+			(xy 106.68 67.31) (xy 109.22 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c1018c14-baf6-4d26-b2d0-6244a03ce396")
+	)
+	(wire
+		(pts
+			(xy 99.06 67.31) (xy 93.98 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d23e1aa7-9008-4a3f-99b5-95db2ca1dcc8")
+	)
+	(wire
+		(pts
+			(xy 109.22 67.31) (xy 109.22 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3a023e5-4d74-43da-bb13-b18fa9b2e44e")
+	)
+	(label "ROVER_nEN"
+		(at 153.67 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a38a8de-b6d7-44b3-a7db-1924bbe36989")
 	)
 	(label "ROVER_nEN"
 		(at 158.75 63.5 180)
@@ -853,7 +1059,7 @@
 	)
 	(hierarchical_label "ROVER_EN"
 		(shape input)
-		(at 106.68 67.31 180)
+		(at 93.98 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -864,7 +1070,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 77.47 0)
+		(at 109.22 76.2 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -874,7 +1081,7 @@
 		(dnp no)
 		(uuid "1db271b1-bcc3-4968-8b09-78bcaf317f66")
 		(property "Reference" "R21"
-			(at 113.03 76.2 0)
+			(at 105.41 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -884,7 +1091,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 113.03 78.74 0)
+			(at 105.41 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -894,7 +1101,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 107.442 77.47 90)
+			(at 110.998 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -905,7 +1112,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 77.47 0)
+			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -916,7 +1123,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 77.47 0)
+			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -936,6 +1143,86 @@
 			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
 				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 102.87 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f36eb99-d3d4-4de5-9726-cdf305b10410")
+		(property "Reference" "R29"
+			(at 102.87 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 102.87 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 102.87 69.088 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 102.87 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41f49122-85d9-4887-a034-46709361cc53")
+		)
+		(pin "2"
+			(uuid "59d92026-3b74-4567-b6ae-e344200c3b36")
+		)
+		(instances
+			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
+				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -1024,6 +1311,99 @@
 			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
 				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
 					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 153.67 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98636cc2-d95d-4565-a2dd-340673a08740")
+		(property "Reference" "D2"
+			(at 156.21 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF26A"
+			(at 156.21 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 153.67 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 153.67 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMF26A"
+			(at 153.67 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5f12e17-cf75-4cb9-86b8-ce1c02171efb")
+		)
+		(pin "2"
+			(uuid "c724f7e9-e884-415e-8cf3-d400c1dda77a")
+		)
+		(instances
+			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
+				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -1283,7 +1663,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 81.28 0)
+		(at 109.22 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1293,7 +1673,7 @@
 		(dnp no)
 		(uuid "d2bf91f7-3087-4389-83e4-bd1c5da97165")
 		(property "Reference" "#PWR0104"
-			(at 109.22 87.63 0)
+			(at 109.22 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1304,7 +1684,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 85.344 0)
+			(at 109.22 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1314,7 +1694,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 81.28 0)
+			(at 109.22 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1325,7 +1705,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 81.28 0)
+			(at 109.22 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1336,7 +1716,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 81.28 0)
+			(at 109.22 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1353,6 +1733,84 @@
 			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
 				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
 					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 153.67 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f58dcdf9-9af0-46a6-b83b-300a292a65c9")
+		(property "Reference" "#PWR086"
+			(at 153.67 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ad53275-4c56-438b-a552-e1cbf6c1b791")
+		)
+		(instances
+			(project "UMRT27_PYL_DeploymentPCB_rA_SC"
+				(path "/708ecf6c-b859-467e-af6b-f5ec8babff5a/40a299ee-e6b7-43de-ae47-a7b0357869af"
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
