@@ -4411,16 +4411,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 130.81) (xy 55.88 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0c0f66d-7932-4c27-8376-cbd8d9d668ba")
-	)
-	(wire
-		(pts
 			(xy 45.72 100.33) (xy 55.88 100.33)
 		)
 		(stroke
@@ -4930,7 +4920,7 @@
 		)
 		(uuid "07451564-9998-4aed-8874-18e6bfb717fa")
 	)
-	(hierarchical_label "BNO_INT"
+	(hierarchical_label "IMU_INT1"
 		(shape input)
 		(at 50.8 128.27 180)
 		(effects
@@ -4952,7 +4942,7 @@
 		)
 		(uuid "14d461f7-9aee-4845-9d38-4dcc7d4a0325")
 	)
-	(hierarchical_label "BNO_CS"
+	(hierarchical_label "IMU_CS"
 		(shape output)
 		(at 96.52 168.91 0)
 		(effects
@@ -4974,7 +4964,7 @@
 		)
 		(uuid "2df11208-5d3a-4d1c-8f96-9135922fd243")
 	)
-	(hierarchical_label "BNO_WAKE"
+	(hierarchical_label "IMU_INT2"
 		(shape output)
 		(at 96.52 143.51 0)
 		(effects
@@ -5006,17 +4996,6 @@
 			(justify left)
 		)
 		(uuid "3df76b46-57c8-416f-9bee-de88c4ef344c")
-	)
-	(hierarchical_label "BNO_RST"
-		(shape output)
-		(at 50.8 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5db284a1-3c97-4f8c-a3eb-3a4c62b95eb8")
 	)
 	(hierarchical_label "BMP_CS"
 		(shape output)
@@ -10493,5 +10472,9 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 55.88 130.81)
+		(uuid "f81572fa-877c-49ff-b6af-3866b5d151b7")
 	)
 )
